@@ -10,7 +10,7 @@ It's simple, just add `_cache` at the final of placeholder.
 `%pinger_players_127.0.0.1_cache%` And placeholder response will be cached for a certain time.
 
 ## How many time?
-On Pinger configuration you can edit how many time (in seconds) the request be cached by default.
+On [Pinger configuration](https://github.com/Rubenicos/Pinger-Expansion/wiki#configuration) you can edit how many time (in seconds) the request be cached by default.
 
 If you want to use a custom time just put `_cache:[seconds]` at final.
 
